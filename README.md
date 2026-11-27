@@ -11,7 +11,7 @@ and adds up. It never gives advice.
 **Extract → Ingest → Search**, all inside Elastic:
 
 1. **Extract**: one call, `POST _inference/document_extraction/.jina-reader`, turns the photo into Markdown.
-   Jina OCR does the reading (preview on Elasticsearch Serverless).
+   Jina OCR v1 does the reading (preview on Elasticsearch Serverless).
 2. **Ingest**: the app pulls the numbers out and saves one document per label (`food_labels`) and one entry
    per thing you eat (`food_log`).
 3. **Search**: by default the search matches words only (typo-tolerant, but "peanuts" will not find
